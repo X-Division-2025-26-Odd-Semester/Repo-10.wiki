@@ -1,1 +1,0 @@
-Design a semi-automatic ,lightweight, efficient, aesthetically pleasing, economical, eco-friendly, portable, easy to use rubik's cube solver.
